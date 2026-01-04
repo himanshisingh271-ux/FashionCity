@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <div class="container">
+       <nav>
+        <img src="new_fashioncity_logo.png">
+           <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Category</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
+    </nav>
+    <div class="text-box">
+        <div class="left">
+            <h1>Fashion<span>City</span></h1>
+            <h2>Shopping Online,Buy 1 get 1 Free</h2>
+            <p>Do It With Style 
+            </p>
+            <button class="btn">Learn More</button>
+
+        </div>
+        <div class="right">
+            <div class="art"></div>
+            <img src="man-png.png" id="imgid">
+        </div>
+    </div>
+    <div class="category-container">
+
+    <div class="category-box left">
+        <div class="art1"></div>
+        <img src="man-png.png" alt="Men" onclick="setimg('man-png.png')">
+        <p>Men's</p>
+    </div>
+    <div class="category-box left">
+        <div class="art1"></div>
+        <img src="woman.png" alt="Women" onclick="setimg('woman.png')">
+        <p>Women's</p>
+    </div>
+
+    <div class="category-box left">
+        <div class="art1"></div>
+        <img src="kid.png" alt="Kids" onclick="setimg('kid.png')">
+        <p>Kid's</p>
+        </div>
+    </div>
+</div>
+<script>
+       function setimg(path)
+       {
+        document.querySelector('#imgid').src=path;
+       }
+
+</script>
+</body>
+</html>
